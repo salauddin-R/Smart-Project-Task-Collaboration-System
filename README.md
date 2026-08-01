@@ -6,12 +6,7 @@ analytics. **This repository is the frontend (React + Vite SPA).**
 
 ## 🔗 Live & Source
 
-| | |
-|---|---|
-| **Live App** | https://elite-alumni-pool-frontend.vercel.app |
-| **Live API** | https://elite-alumni-pool-backend.vercel.app |
-| **Frontend repo** | https://github.com/reazulislamreaz/elite-alumni-pool-frontend |
-| **Backend repo** | https://github.com/reazulislamreaz/elite-alumni-pool-backend |
+
 
 ## 🔑 Demo Credentials
 
